@@ -1,0 +1,48 @@
+/* CSS Reset (important when returning to CSS) */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: system-ui, -apple-system, BlinkMacSystemFont, sans-serif;
+  background-color: hsl(212, 45%, 89%);
+}
+
+/* Center the card */
+.container {
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+/* Card */
+.card {
+  background-color: white;
+  width: 320px;
+  padding: 1rem;
+  border-radius: 1rem;
+  text-align: center;
+}
+
+/* Image */
+.qr-image {
+  width: 100%;
+  border-radius: 0.75rem;
+  margin-bottom: 1rem;
+}
+
+/* Title */
+.card h1 {
+  font-size: 1.25rem;
+  margin-bottom: 0.75rem;
+  color: hsl(218, 44%, 22%);
+}
+
+/* Description */
+.card p {
+  font-size: 0.95rem;
+  color: hsl(220, 15%, 55%);
+  line-height: 1.4;
+}
